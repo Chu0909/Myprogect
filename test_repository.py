@@ -1,23 +1,23 @@
 from app.database import Base, SessionLocal, engine
-from app.models.book import Book
-from app.repositories.book_repository import BookRepository
+from app.models.game import Game
+from app.repositories.game_repository import GameRepository
 
 Base.metadata.create_all(bind=engine)
 
 db = SessionLocal()
 
-repository = BookRepository(db)
+repository = GameRepository(db)
 
-book = Book(
-    title="Высоконагруженные приложения",
-    author="Мартин Клеппман",
+game = Game(
+    Name="Мстители",
+    Outhour="Марвел",
 )
 
-repository.create(book)
+repository.create(game)
 
-books = repository.get_all()
+games = repository.get_all()
 
-for book in books:
-    print(book.id, book.title, book.author)
+for book in games:
+    print(game.id, game.Name, book.Outhour)
 
 db.close()

@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day2">
-      <change afterPath="$PROJECT_DIR$/app/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/handlers/book.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/repositories/book_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/book_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_repository.py" afterDir="false" />
+    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day3-4">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/handlers/book.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/game.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/book.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/book.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/repositories/book_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/game_repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/book.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/services/book_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/game_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_repository.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,20 +52,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "feat/database",
-    "last_opened_file_path": "/home/user/PycharmProjects/Myprogect",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feat/database&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/user/PycharmProjects/Myprogect&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/app" />
@@ -129,7 +128,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783492086963</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="feat: Day3-4">
+      <option name="closed" value="true" />
+      <created>1783500158835</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1783500158835</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -149,6 +156,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: hello World" />
     <MESSAGE value="feat: Day2" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Day2" />
+    <MESSAGE value="feat: Day3-4" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: Day3-4" />
   </component>
 </project>

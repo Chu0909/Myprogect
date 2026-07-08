@@ -1,0 +1,65 @@
+from fastapi import HTTPException, status
+from sqlalchemy.orm import Session
+
+from app.models.game import Game
+from app.repositories.game_repository import GameRepository
+from app.schemas.game import GameCreate, GameUpdate
+
+
+class BookService:
+
+    def __init__(self, db: Session):
+        self.repository = GameRepository(db)
+
+    def create_game(self, schema: GameCreate) -> Game:
+        game = Game(
+            Name=schema.Name,
+            Outhour=schema.Outhor,
+        )
+
+        return self.repository.create(game)
+
+    def get_games(self) -> list[Game]:
+        return self.repository.get_all()
+
+    def get_book(self, book_id: int) -> Game:
+        game = self.repository.get_by_id(book_id)
+
+        if game is None:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Game not found",
+            )
+
+        return game
+
+    def update_game(
+            self,
+            game_id: int,
+            schema: GameUpdate,
+    ) -> Game:
+
+        game = self.get_book(game_id)
+
+        if schema.Name is None and schema.Outhor is None:
+            raise HTTPException(
+                status_code=status.HTTP_400_BAD_REQUEST,
+                detail="At least one field must be provided",
+            )
+
+        if schema.Name is not None:
+            game.Name = schema.Name
+
+        if schema.Outhor is not None:
+            game.Outhor = schema.Outhor
+
+        return self.repository.update(game)
+
+    def delete_game(self, game_id: int) -> None:
+        game = self.get_book(game_id)
+
+        self.repository.delete(game)
+
+
+class GameService:
+    pass
