@@ -2,21 +2,11 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day55">
-      <change afterPath="$PROJECT_DIR$/app/auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/handlers/auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/handlers/users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/models/user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/repositories/user_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/token.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/schemas/user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/auth_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/services/user_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/app/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/config/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/handlers/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/game.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/models/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/repositories/game_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/game_repository.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/schemas/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/services/game_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/game_service.py" afterDir="false" />
     </list>
@@ -154,7 +144,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783514707600</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="feat: Day55">
+      <option name="closed" value="true" />
+      <created>1783587642739</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783587642739</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

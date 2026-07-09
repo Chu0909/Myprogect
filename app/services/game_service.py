@@ -24,11 +24,11 @@ class GameService:
 
         return self.repository.create(game)
 
-    def get_games(self) -> list[Game]:
+    def get_games(self) -> list[type[Game]]:
         return self.repository.get_all()
 
-    def get_book(self, book_id: int) -> Game:
-        game = self.repository.get_by_id(book_id)
+    def get_game(self, game_id: int) -> Game:
+        game = self.repository.get_by_id(game_id)
 
         if game is None:
             raise HTTPException(
@@ -44,9 +44,9 @@ class GameService:
             schema: GameUpdate,
     ) -> Game:
 
-        game = self.get_book(game_id)
+        game = self.get_game(game_id)
 
-        if schema.Name is None and schema.Outhor is None:
+        if schema.Name is None and schema.Outhour is None:
             raise HTTPException(
                 status_code=status.HTTP_400_BAD_REQUEST,
                 detail="At least one field must be provided",
@@ -55,12 +55,15 @@ class GameService:
         if schema.Name is not None:
             game.Name = schema.Name
 
-        if schema.Outhor is not None:
-            game.Outhor = schema.Outhor
+        if schema.Outhour is not None:
+            game.Outhour = schema.Outhour
 
         return self.repository.update(game)
 
     def delete_game(self, game_id: int) -> None:
-        game = self.get_book(game_id)
+        game = self.get_game(game_id)
 
         self.repository.delete(game)
+
+    def get_game(self):
+        pass

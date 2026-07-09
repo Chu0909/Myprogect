@@ -22,16 +22,16 @@ class GameRepository:
         return game
 
 
-    def get_all(self) -> list[Game]:
+    def get_all(self) -> list[type[Game]]:
         return self.db.query(Game).all()
 
     def get_by_id(
         self,
         game_id: int,
-    ) -> Game | None:
+    ) -> type[Game] | None:
 
-        return (
-            self.db.query(Game)
+        return(
+        self.db.query(Game)
             .filter(Game.id == game_id)
             .first()
         )
