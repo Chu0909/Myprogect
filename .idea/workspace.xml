@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day3-4">
+    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day55">
+      <change afterPath="$PROJECT_DIR$/app/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/handlers/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/handlers/users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/user_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/token.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/auth_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/user_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/handlers/book.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/app/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/config.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/repositories/book_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/game_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/book.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/services/book_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/game_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/app/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/services/game_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/game_service.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,6 +78,7 @@
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/app" />
+      <recent name="$PROJECT_DIR$" />
     </key>
   </component>
   <component name="RunManager">
@@ -136,7 +146,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783500158835</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="feat: Day55">
+      <option name="closed" value="true" />
+      <created>1783514707600</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783514707600</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -157,6 +175,7 @@
     <MESSAGE value="feat: hello World" />
     <MESSAGE value="feat: Day2" />
     <MESSAGE value="feat: Day3-4" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Day3-4" />
+    <MESSAGE value="feat: Day55" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: Day55" />
   </component>
 </project>

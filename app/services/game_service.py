@@ -6,7 +6,7 @@ from app.repositories.game_repository import GameRepository
 from app.schemas.game import GameCreate, GameUpdate
 
 
-class BookService:
+class GameService:
 
     def __init__(self, db: Session):
         self.repository = GameRepository(db)
@@ -14,7 +14,12 @@ class BookService:
     def create_game(self, schema: GameCreate) -> Game:
         game = Game(
             Name=schema.Name,
-            Outhour=schema.Outhor,
+            Genre=schema.Genre,
+            Description=schema.Description,
+            Number_top=schema.Number_top,
+            Count_likes=schema.Count_likes,
+            Outhour=schema.Outhour,
+
         )
 
         return self.repository.create(game)
@@ -59,7 +64,3 @@ class BookService:
         game = self.get_book(game_id)
 
         self.repository.delete(game)
-
-
-class GameService:
-    pass
