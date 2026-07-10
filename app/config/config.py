@@ -4,7 +4,7 @@ from pathlib import Path
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 PROJECT_ENV_FILE = PROJECT_ROOT / ".env"
 
 
@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     port: int = 8000
     database_url: str = "sqlite:///./database.db"
     secret_key: str = "change-me"
-    algorithm: str = "HS256"
+    algorithm: str = "RS256"
     access_token_expire_minutes: int = 30
 
     model_config = SettingsConfigDict(

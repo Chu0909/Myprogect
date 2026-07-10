@@ -6,7 +6,7 @@ from app.schemas.game import GameCreate, GameResponse, GameUpdate
 from app.services.game_service import GameService
 
 router = APIRouter(
-    prefix="/game",
+    prefix="/games",
     tags=["game"],
 )
 
@@ -37,8 +37,7 @@ def create_game(
 def get_games(
     service: GameService = Depends(get_game_service),
 ):
-
-    return service.get_game()
+    return service.get_games()
 
 
 @router.get(

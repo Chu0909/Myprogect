@@ -34,22 +34,6 @@ def read_root() -> dict[str, str]:
     return {"message": f"{settings.app_name} is running"}
 
 
-
-@app.post("/game", response_model=GameResponse)
-def create_game(game: GameCreate):
-    return {
-        "id": 1,
-        "Name": game.Name,
-        "Genre": game.Genre,
-        "Description": game.Description,
-        "Number_top": game.Number_top,
-        "Count-Likes": game.Count_likes,
-        "Outhour": game.Outhour,
-
-
-    }
-
-
 if __name__ == '__main__':
     uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
 

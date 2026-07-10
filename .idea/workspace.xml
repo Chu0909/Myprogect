@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day55">
+    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day6666">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/config.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/handlers/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/game.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/repositories/game_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/game_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/services/game_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/game_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/models/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/games.db" beforeDir="false" afterPath="$PROJECT_DIR$/games.db" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -67,8 +69,8 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/app" />
       <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/app" />
     </key>
   </component>
   <component name="RunManager">
@@ -152,7 +154,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783587642739</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="feat: Day6666">
+      <option name="closed" value="true" />
+      <created>1783601238253</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783601238253</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -174,6 +184,7 @@
     <MESSAGE value="feat: Day2" />
     <MESSAGE value="feat: Day3-4" />
     <MESSAGE value="feat: Day55" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Day55" />
+    <MESSAGE value="feat: Day6666" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: Day6666" />
   </component>
 </project>
