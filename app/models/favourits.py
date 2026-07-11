@@ -8,6 +8,6 @@ class Favorites(Base):
 
     id = Column(Integer, primary_key=True)
     games_id = Column(Integer, ForeignKey("games.id"))
-    my_like = Column(Integer, ForeignKey("users.id"))
+    user_id = Column(Integer, ForeignKey("users.id"))
 
 
