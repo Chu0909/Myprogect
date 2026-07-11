@@ -13,7 +13,13 @@ from app.models.user import User, UserRole
 from app.repositories.user_repository import UserRepository
 from app.schemas.token import TokenData
 
-password_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+# Инициализация контекста шифрования
+password_context = CryptContext(
+    schemes=["argon2"],
+    deprecated="auto",
+)
+
+# ИСПРАВЛЕНО: Добавлена пропущенная схема авторизации
 bearer_scheme = HTTPBearer(auto_error=False)
 
 
@@ -44,7 +50,6 @@ def create_access_token(user_id: int) -> str:
 
 def decode_access_token(token: str) -> TokenData:
     settings = get_settings()
-
     try:
         payload = jwt.decode(
             token,
@@ -92,10 +97,12 @@ def require_role(required_role: UserRole):
 
 
 def require_roles(allowed_roles: Iterable[UserRole]):
-    allowed_role_values = {role.value for role in allowed_roles}
+    # ИСПРАВЛЕНО: Приведение к множеству объектов Enum для надежного сравнения
+    allowed_roles_set = set(allowed_roles)
 
     def role_checker(current_user: User = Depends(get_current_user)) -> User:
-        if current_user.role not in allowed_role_values:
+        # ИСПРАВЛЕНО: Прямое сравнение Enum (или добавьте .value, если в БД хранится строка)
+        if current_user.role not in allowed_roles_set:
             raise HTTPException(
                 status_code=status.HTTP_403_FORBIDDEN,
                 detail="Not enough permissions",

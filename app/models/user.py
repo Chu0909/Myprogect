@@ -28,3 +28,5 @@ class User(Base):
         default=UserRole.USER.value,
         nullable=False,
     )
+
+

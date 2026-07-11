@@ -37,3 +37,4 @@ class UserRepository:
         self.db.refresh(user)
 
         return user
+
