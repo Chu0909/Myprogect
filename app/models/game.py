@@ -1,11 +1,11 @@
 from sqlalchemy import Integer, String
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.database import Base
 
 
 class Game(Base):
-    __tablename__ = "game"
+    __tablename__ = "games"
 
     # ИСПРАВЛЕНО: Добавлены все необходимые импорты выше
     id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
@@ -20,6 +20,7 @@ class Game(Base):
     # Исправлена опечатка автора (был Outhour, стало author).
     # Если опечатка была сделана намеренно — можете вернуть как было.
     Outhour: Mapped[str] = mapped_column(String, nullable=False)
+    users = relationship("Favourite", backref="game")
 
 
 

@@ -4,6 +4,13 @@ from sqlalchemy import Boolean, String
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.database import Base
+from sqlalchemy import create_engine, MetaData, Table, Integer, String, \
+    Column, DateTime, ForeignKey, Numeric, SmallInteger
+
+from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy.orm import relationship
+
+from datetime import datetime
 
 
 class UserRole(str, Enum):
@@ -29,4 +36,4 @@ class User(Base):
         nullable=False,
     )
 
-
+    games = relationship("Favourite", backref='user')

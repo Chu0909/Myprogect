@@ -7,6 +7,7 @@ from app.database import Base, engine
 from app.handlers.auth import router as auth_router
 from app.handlers.game import router as game_router
 from app.handlers.users import router as users_router
+from app.handlers.favourits import router as favourites_router
 from app.models.game import Game
 from app.models.user import User
 from app.schemas.game import GameCreate, GameResponse
@@ -26,16 +27,14 @@ app.include_router(auth_router)
 app.include_router(game_router)
 app.include_router(users_router)
 app.include_router(health_router)
+app.include_router(favourites_router)
 
-
-
-@app.get("/")
-def read_root() -> dict[str, str]:
-    return {"message": f"{settings.app_name} is running"}
 
 
 if __name__ == '__main__':
-    uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
+    uvicorn.run("main:app", host=settings.host, port=8000, reload=True)
+
+
 
 
 
