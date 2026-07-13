@@ -1,19 +1,19 @@
 import requests
 import streamlit as st
 
-from api.client import get_error_message, get_item
-from components.item_card import render_admin_actions, render_favorite_button
+from frontend.api.client import get_error_message, get_game
+from frontend.components.game_card import render_admin_actions, render_favorite_button
 
 
-item_id = st.session_state.get("selected_item_id")
+game_id = st.session_state.get("selected_item_id")
 
-if item_id is None:
+if game_id is None:
     st.info("Сначала выберите запись в каталоге.")
     st.page_link("pages/catalog.py", label="Перейти в каталог")
     st.stop()
 
 try:
-    response = get_item(item_id)
+    response = get_game(game_id)
 except requests.RequestException:
     st.error("Не удалось выполнить запрос к backend.")
     st.stop()
@@ -22,13 +22,13 @@ if not response.ok:
     st.error(get_error_message(response))
     st.stop()
 
-item = response.json()
+game = response.json()
 
-st.header(item["title"])
+st.header(game["title"])
 
-if item.get("image_url"):
-    st.image(item["image_url"], width=500)
+if game.get("image_url"):
+    st.image(game["image_url"], width=500)
 
-st.write(item.get("description", ""))
-render_favorite_button(item, key_prefix="details")
-render_admin_actions(item["id"], key_prefix="details")
+st.write(game.get("description", ""))
+render_favorite_button(game, key_prefix="details")
+render_admin_actions(game["id"], key_prefix="details")

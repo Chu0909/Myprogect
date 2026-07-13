@@ -1,43 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy,uguyuhkft7">
-      <change afterPath="$PROJECT_DIR$/frontend/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/auth/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/auth/state.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/components/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/components/item_card.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/catalog.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/create_item.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/details.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/edit_item.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/favorites.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/login.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/profile.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/pages/registration.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/config/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config/config.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/handlers/favourits.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/favourite.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/favourite.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/favourite.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/user.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/repositories/favourits_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/favourite_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/favourit.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/favourite.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/services/favourits_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/favourite_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/api/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/api/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/api/client.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/api/client.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/streamlit/config.toml" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/streamlit/config.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/games.db" beforeDir="false" afterPath="$PROJECT_DIR$/games.db" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/another.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/book1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/books.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/conteiner.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/form.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/grid.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/home.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/successfull_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/components/item_card.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/components/game_card.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/catalog.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/catalog.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/create_item.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/create_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/details.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/details.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/edit_item.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/edit_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/favorites.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/favorites.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -254,7 +228,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783860486047</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy,uguyuhkft7dfhdzhxzdfhzdrh">
+      <option name="closed" value="true" />
+      <created>1783933069324</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1783933069324</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -281,6 +263,8 @@
     <MESSAGE value="feat: Day66667777456463636245747" />
     <MESSAGE value="feat: Day66667777456463636245747353345346" />
     <MESSAGE value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy,uguyuhkft7" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy,uguyuhkft7" />
+    <MESSAGE value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy,uguyuhkft7dfhdzhxzdfhzdrh" />
+    <MESSAGE value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy" />
   </component>
 </project>

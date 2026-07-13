@@ -1,44 +1,44 @@
 import requests
 import streamlit as st
 
-from api.client import get_error_message, get_item, update_item
+from api.client import get_error_message, get_game, update_game
 from auth.state import require_admin
 
 
 require_admin()
 st.header("Редактирование записи")
 
-item_id = st.session_state.get("edit_item_id")
+name_id = st.session_state.get("edit_name_id")
 
-if item_id is None:
+if name_id is None:
     st.info("Сначала выберите запись для редактирования.")
     st.stop()
 
 try:
-    item_response = get_item(item_id)
+    game_response = get_game(name_id)
 except requests.RequestException:
     st.error("Не удалось получить запись с backend.")
     st.stop()
 
-if not item_response.ok:
-    st.error(get_error_message(item_response))
+if not game_response.ok:
+    st.error(get_error_message(game_response))
     st.stop()
 
-item = item_response.json()
+game = game_response.json()
 
-with st.form(f"edit_item_form_{item_id}"):
-    title = st.text_input("Название", value=item["title"])
+with st.form(f"edit_item_form_{name_id}"):
+    title = st.text_input("Название", value=game["title"])
     short_description = st.text_area(
         "Краткое описание",
-        value=item.get("short_description", ""),
+        value=game.get("short_description", ""),
     )
     description = st.text_area(
         "Полное описание",
-        value=item.get("description", ""),
+        value=game.get("description", ""),
     )
     image_url = st.text_input(
         "Ссылка на изображение",
-        value=item.get("image_url") or "",
+        value=game.get("image_url") or "",
     )
     submitted = st.form_submit_button("Сохранить")
 
@@ -55,13 +55,13 @@ if submitted:
     }
 
     try:
-        response = update_item(item_id, payload)
+        response = update_game(name_id, payload)
     except requests.RequestException:
         st.error("Не удалось выполнить запрос к backend.")
         st.stop()
 
     if response.ok:
-        st.session_state["selected_item_id"] = item_id
+        st.session_state["selected_game_id"] = name_id
         st.switch_page("pages/details.py")
     else:
         st.error(get_error_message(response))

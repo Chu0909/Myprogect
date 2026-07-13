@@ -60,13 +60,13 @@ pages = {
 if is_admin():
     pages["Администратор"] = [
         st.Page(
-            "pages/create_item.py",
+            "frontend/pages/create_game.py",
             title="Создать запись",
             icon=":material/add:",
             url_path="create-item",
         ),
         st.Page(
-            "pages/edit_item.py",
+            "frontend/pages/edit_game.py",
             title="Редактировать запись",
             icon=":material/edit:",
             url_path="edit-item",

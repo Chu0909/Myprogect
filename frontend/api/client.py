@@ -3,12 +3,13 @@ from streamlit import session_state
 import requests
 
 
+
 BACKEND_URL = "http://127.0.0.1:8000"
 
 LOGIN_ENDPOINT = f"{BACKEND_URL}/auth/login/"
 REGISTER_ENDPOINT = f"{BACKEND_URL}/auth/register/"
 PROFILE_ENDPOINT = f"{BACKEND_URL}/users/me/"
-GAME_ENDPOINT = f"{BACKEND_URL}/games/"
+GAME_ENDPOINT = f"{BACKEND_URL}/game/"
 FAVOURITES_ENDPOINT = f"{BACKEND_URL}/Favourite/"
 
 
@@ -71,15 +72,15 @@ def get_profile() -> requests.Response:
     return request_with_authorization_header("GET", PROFILE_ENDPOINT)
 
 
-def get_items() -> requests.Response:
+def get_games() -> requests.Response:
     # Авторизованному пользователю backend вернёт его is_favorite.
     if session_state.get("access_token"):
         return request_with_authorization_header("GET", GAME_ENDPOINT)
     return requests.get(GAME_ENDPOINT)
 
 
-def get_item(item_id: int) -> requests.Response:
-    endpoint = f"{GAME_ENDPOINT}{item_id}/"
+def get_game(game_id: int) -> requests.Response:
+    endpoint = f"{GAME_ENDPOINT}{game_id}/"
 
     if session_state.get("access_token"):
         return request_with_authorization_header("GET", endpoint)
@@ -90,17 +91,17 @@ def get_favorites() -> requests.Response:
     return request_with_authorization_header("GET", FAVOURITES_ENDPOINT)
 
 
-def add_favorite(item_id: int) -> requests.Response:
-    endpoint = f"{FAVOURITES_ENDPOINT}{item_id}/"
+def add_favorite(game_id: int) -> requests.Response:
+    endpoint = f"{FAVOURITES_ENDPOINT}{game_id}/"
     return request_with_authorization_header("POST", endpoint)
 
 
-def remove_favorite(item_id: int) -> requests.Response:
-    endpoint = f"{FAVOURITES_ENDPOINT}{item_id}/"
+def remove_favorite(game_id: int) -> requests.Response:
+    endpoint = f"{FAVOURITES_ENDPOINT}{game_id}/"
     return request_with_authorization_header("DELETE", endpoint)
 
 
-def create_item(payload: dict) -> requests.Response:
+def create_game(payload: dict) -> requests.Response:
     return request_with_authorization_header(
         "POST",
         GAME_ENDPOINT,
@@ -108,8 +109,8 @@ def create_item(payload: dict) -> requests.Response:
     )
 
 
-def update_item(item_id: int, payload: dict) -> requests.Response:
-    endpoint = f"{GAME_ENDPOINT}{item_id}/"
+def update_game(game_id: int, payload: dict) -> requests.Response:
+    endpoint = f"{GAME_ENDPOINT}{game_id}/"
     return request_with_authorization_header(
         "PATCH",
         endpoint,
@@ -117,6 +118,6 @@ def update_item(item_id: int, payload: dict) -> requests.Response:
     )
 
 
-def delete_item(item_id: int) -> requests.Response:
-    endpoint = f"{GAME_ENDPOINT}{item_id}/"
+def delete_game(game_id: int) -> requests.Response:
+    endpoint = f"{GAME_ENDPOINT}{game_id}/"
     return request_with_authorization_header("DELETE", endpoint)

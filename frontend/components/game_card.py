@@ -3,28 +3,28 @@ import streamlit as st
 
 from api.client import (
     add_favorite,
-    delete_item,
+    delete_game,
     get_error_message,
     remove_favorite,
 )
 from auth.state import is_admin, is_authenticated
 
 
-def render_favorite_button(item: dict, key_prefix: str) -> None:
+def render_favorite_button(game: dict, key_prefix: str) -> None:
     if not is_authenticated():
         st.caption("Войдите, чтобы добавить запись в избранное.")
         return
 
-    item_id = item["id"]
-    is_favorite = item.get("is_favorite", False)
+    game_id = game["id"]
+    is_favorite = game.get("is_favorite", False)
     button_text = "Убрать из избранного" if is_favorite else "В избранное"
 
-    if st.button(button_text, key=f"{key_prefix}_favorite_{item_id}"):
+    if st.button(button_text, key=f"{key_prefix}_favorite_{game_id}"):
         try:
             if is_favorite:
-                response = remove_favorite(item_id)
+                response = remove_favorite(game_id)
             else:
-                response = add_favorite(item_id)
+                response = add_favorite(game_id)
         except requests.RequestException:
             st.error("Не удалось выполнить запрос к backend.")
             return
@@ -35,7 +35,7 @@ def render_favorite_button(item: dict, key_prefix: str) -> None:
             st.error(get_error_message(response))
 
 
-def render_admin_actions(item_id: int, key_prefix: str) -> None:
+def render_admin_actions(game_id: int, key_prefix: str) -> None:
     if not is_admin():
         return
 
@@ -43,18 +43,18 @@ def render_admin_actions(item_id: int, key_prefix: str) -> None:
 
     if edit_column.button(
         "Редактировать",
-        key=f"{key_prefix}_edit_{item_id}",
+        key=f"{key_prefix}_edit_{game_id}",
     ):
-        st.session_state["edit_item_id"] = item_id
-        st.switch_page("pages/edit_item.py")
+        st.session_state["edit_game_id"] = game_id
+        st.switch_page("pages/edit_game.py")
 
     if delete_column.button(
         "Удалить",
-        key=f"{key_prefix}_delete_{item_id}",
+        key=f"{key_prefix}_delete_{game_id}",
         type="primary",
     ):
         try:
-            response = delete_item(item_id)
+            response = delete_game(game_id)
         except requests.RequestException:
             st.error("Не удалось выполнить запрос к backend.")
             return
@@ -66,22 +66,22 @@ def render_admin_actions(item_id: int, key_prefix: str) -> None:
             st.error(get_error_message(response))
 
 
-def render_item_card(item: dict) -> None:
-    item_id = item["id"]
+def render_game_card(game: dict) -> None:
+    game_id = game["id"]
 
     with st.container(border=True):
-        if item.get("image_url"):
-            st.image(item["image_url"], use_container_width=True)
+        if game.get("image_url"):
+            st.image(game["image_url"], use_container_width=True)
         else:
             st.info("Изображение не добавлено")
 
-        st.subheader(item["title"])
-        st.write(item.get("short_description", ""))
+        st.subheader(game["title"])
+        st.write(game.get("short_description", ""))
 
-        render_favorite_button(item, key_prefix="card")
+        render_favorite_button(game, key_prefix="card")
 
-        if st.button("Подробнее", key=f"card_details_{item_id}"):
-            st.session_state["selected_item_id"] = item_id
+        if st.button("Подробнее", key=f"card_details_{game_id}"):
+            st.session_state["selected_game_id"] = game_id
             st.switch_page("pages/details.py")
 
-        render_admin_actions(item_id, key_prefix="card")
+        render_admin_actions(game_id, key_prefix="card")
