@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     port: int = 8000
     database_url: str = "sqlite:///./database.db"
     secret_key: str = "change-me"
-    algorithm: str = "RS256"
+    algorithm: str = "HS256"
     access_token_expire_minutes: int = 30
 
     model_config = SettingsConfigDict(

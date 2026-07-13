@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends, status
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.schemas.favourit import FavouritesCreate
+from app.schemas.favourite import FavouriteCreate
 from app.schemas.game import GameUpdate, GameCreate
 from app.services.game_service import GameService
-from app.services.favourits_service import FavouriteService
+from app.services.favourite_service import FavouriteService
 
 router = APIRouter(
     prefix="/Favourite",
@@ -24,7 +24,7 @@ def favourite_service(
     status_code=status.HTTP_201_CREATED,
 )
 def add_favourite(
-        schema: FavouritesCreate,
+        schema: FavouriteCreate,
         service: FavouriteService = Depends(favourite_service),
 ):
     return service.add_favourite(schema)

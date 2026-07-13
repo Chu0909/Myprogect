@@ -2,7 +2,7 @@ from sqlalchemy.orm import Session
 
 from app.models.favourite import Favourite
 
-class FavoritesRepository:
+class FavoriteRepository:
 
     def __init__(self, db: Session):
         self.db = db
@@ -35,8 +35,8 @@ class FavoritesRepository:
             .first()
         )
 
-    def delete(self, favourits: Favourite ) -> None:
-        self.db.delete(favourits)
+    def delete(self, favourites: Favourite ) -> None:
+        self.db.delete(favourites)
         self.db.commit()
 
 

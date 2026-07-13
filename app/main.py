@@ -7,7 +7,7 @@ from app.database import Base, engine
 from app.handlers.auth import router as auth_router
 from app.handlers.game import router as game_router
 from app.handlers.users import router as users_router
-from app.handlers.favourits import router as favourites_router
+from app.handlers.favourite import router as favourite_router
 from app.models.game import Game
 from app.models.user import User
 from app.schemas.game import GameCreate, GameResponse
@@ -27,7 +27,7 @@ app.include_router(auth_router)
 app.include_router(game_router)
 app.include_router(users_router)
 app.include_router(health_router)
-app.include_router(favourites_router)
+app.include_router(favourite_router)
 
 
 

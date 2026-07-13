@@ -1,11 +1,11 @@
 from pydantic import BaseModel, ConfigDict, Field
 
-class FavouritesCreate(BaseModel):
+class FavouriteCreate(BaseModel):
     games_id:int = Field()
     user_id:int = Field()
 
 
-class FavouritesResponse(BaseModel):
+class FavouriteResponse(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
     id: int
