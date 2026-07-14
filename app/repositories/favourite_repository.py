@@ -27,11 +27,14 @@ class FavoriteRepository:
     def get_by_id(
             self,
             game_id: int,
-    ) -> type[Favourite] | None:
-
+            user_id: int,  # Добавили ID пользователя в аргументы
+    ) -> Favourite | None:
         return (
-            self.db.query()
-            .filter(Favourite.id == game_id)
+            self.db.query(Favourite)
+            .filter(
+                Favourite.id == game_id,
+                Favourite.user_id == user_id  # Фильтрация по обоим полям
+            )
             .first()
         )
 

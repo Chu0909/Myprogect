@@ -4,4 +4,4 @@ showSidebarNavigation = true
 
 [theme]
 primaryColor = "#2563EB"
-background = "green"
+backgroundColor = "white"

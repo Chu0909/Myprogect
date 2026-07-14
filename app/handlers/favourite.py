@@ -8,7 +8,7 @@ from app.services.game_service import GameService
 from app.services.favourite_service import FavouriteService
 
 router = APIRouter(
-    prefix="/Favourite",
+    prefix="/favourite",
     tags=["favourite"],
 )
 

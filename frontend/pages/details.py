@@ -1,8 +1,8 @@
 import requests
 import streamlit as st
 
-from frontend.api.client import get_error_message, get_game
-from frontend.components.game_card import render_admin_actions, render_favorite_button
+from api.client import get_error_message, get_game
+from components.game_card import render_admin_actions, render_favourite_button
 
 
 game_id = st.session_state.get("selected_item_id")
@@ -24,11 +24,8 @@ if not response.ok:
 
 game = response.json()
 
-st.header(game["title"])
+st.header(game["Name"])
 
-if game.get("image_url"):
-    st.image(game["image_url"], width=500)
-
-st.write(game.get("description", ""))
-render_favorite_button(game, key_prefix="details")
+st.write(game.get("Description", ""))
+render_favourite_button(game, key_prefix="details")
 render_admin_actions(game["id"], key_prefix="details")

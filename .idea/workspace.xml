@@ -2,16 +2,27 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy">
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/api/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/api/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/handlers/favourite.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/favourite.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/handlers/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/repositories/favourite_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/favourite_repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/schemas/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/services/favourite_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/favourite_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/books.db" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/api/client.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/api/client.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/components/item_card.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/components/game_card.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/auth/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/components/game_card.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/components/game_card.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/pages/catalog.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/catalog.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/create_item.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/create_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/create_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/create_game.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/pages/details.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/details.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/edit_item.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/edit_game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/favorites.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/favorites.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/edit_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/edit_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/pages/favorites.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/favourite.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/session/user.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/streamlit/config.toml" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/.streamlit/config.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/games.db" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,21 +65,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.client.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feat/database&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/user/PycharmProjects/Myprogect&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.client.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feat/database",
+    "last_opened_file_path": "/home/user/PycharmProjects/Myprogect",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.grazie"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/frontend" />

@@ -1,10 +1,9 @@
 import requests
 import streamlit as st
 
-from api.client import get_error_message, get_game
+from api.client import get_error_message, get_games, get_game
 from auth.state import is_admin
 from components.game_card import render_game_card
-
 
 st.header("Каталог")
 
@@ -13,7 +12,7 @@ if is_admin():
         st.switch_page("pages/create_game.py")
 
 try:
-    response = get_game()
+    response = get_games()
 except requests.RequestException:
     st.error("Backend недоступен. Проверьте запуск FastAPI.")
     st.stop()
@@ -30,6 +29,6 @@ if not game:
 
 columns = st.columns(3)
 
-for index, games in enumerate(game):
+for index, game in enumerate(game):
     with columns[index % 3]:
-        render_game_card(games)
+        render_game_card(game)

@@ -6,7 +6,7 @@ from app.schemas.game import GameCreate, GameResponse, GameUpdate
 from app.services.game_service import GameService
 
 router = APIRouter(
-    prefix="/games",
+    prefix="/game",
     tags=["game"],
 )
 

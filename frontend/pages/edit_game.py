@@ -26,13 +26,10 @@ if not game_response.ok:
 
 game = game_response.json()
 
-with st.form(f"edit_item_form_{name_id}"):
-    title = st.text_input("Название", value=game["title"])
-    short_description = st.text_area(
-        "Краткое описание",
-        value=game.get("short_description", ""),
-    )
-    description = st.text_area(
+with st.form(f"edit_game_form_{name_id}"):
+    Name = st.text_input("Название", value=game["Name"])
+
+    Description = st.text_area(
         "Полное описание",
         value=game.get("description", ""),
     )
@@ -43,14 +40,13 @@ with st.form(f"edit_item_form_{name_id}"):
     submitted = st.form_submit_button("Сохранить")
 
 if submitted:
-    if not title.strip():
+    if not Name.strip():
         st.error("Укажите название.")
         st.stop()
 
     payload = {
-        "title": title.strip(),
-        "short_description": short_description.strip(),
-        "description": description.strip(),
+        "Name": Name.strip(),
+        "Description": Description.strip(),
         "image_url": image_url.strip() or None,
     }
 

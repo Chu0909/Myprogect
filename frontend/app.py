@@ -1,44 +1,45 @@
 import streamlit as st
-
 from auth.state import is_admin
 
-
-st.balloons()
-
+# 1. СТРОГО ПЕРВЫЙ ВЫЗОВ: Настройка конфигурации страницы
 st.set_page_config(
     page_title="Каталог",
     page_icon="📚",
     layout="wide",
 )
 
+# 2. Эффекты и анимации можно вызывать только ПОСЛЕ set_page_config
+st.balloons()
+
+# 3. Определение структуры страниц
 pages = {
     "Каталог": [
         st.Page(
             "pages/catalog.py",
             title="Каталог",
             icon=":material/store:",
-            url_path="catalog",
+            url_path="Каталог",
             default=True,
         ),
         st.Page(
             "pages/details.py",
             title="Подробнее",
             icon=":material/article:",
-            url_path="details",
+            url_path="Детали",
         ),
     ],
     "Пользователь": [
         st.Page(
-            "pages/favorites.py",
+            "pages/favourite.py",  # Проверьте, верна ли папка frontend/
             title="Избранное",
-            icon=":material/favorite:",
-            url_path="favorites",
+            icon=":material/favorite:",       # ИСПРАВЛЕНО: favorite вместо favourites
+            url_path="Избранное",
         ),
         st.Page(
             "pages/profile.py",
             title="Профиль",
             icon=":material/person:",
-            url_path="profile",
+            url_path="Профиль",
         ),
     ],
     "Авторизация": [
@@ -46,29 +47,34 @@ pages = {
             "pages/login.py",
             title="Вход",
             icon=":material/login:",
-            url_path="login",
+            url_path="Логин",
         ),
         st.Page(
             "pages/registration.py",
             title="Регистрация",
             icon=":material/person_add:",
-            url_path="registration",
+            url_path="Регистрация",
         ),
     ],
 }
 
+# 4. Динамическое добавление админ-панели
 if is_admin():
     pages["Администратор"] = [
         st.Page(
             "frontend/pages/create_game.py",
             title="Создать запись",
             icon=":material/add:",
-            url_path="create-item",
+            url_path="Добавить_Игру",        # Рекомендуется избегать пробелов в url_path
         ),
         st.Page(
             "frontend/pages/edit_game.py",
             title="Редактировать запись",
             icon=":material/edit:",
-            url_path="edit-item",
+            url_path="Редактировать",
         ),
     ]
+
+# 5. КРИТИЧЕСКИ ВАЖНО: Инициализация и запуск навигации
+pg = st.navigation(pages)
+pg.run()

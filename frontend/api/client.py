@@ -10,7 +10,7 @@ LOGIN_ENDPOINT = f"{BACKEND_URL}/auth/login/"
 REGISTER_ENDPOINT = f"{BACKEND_URL}/auth/register/"
 PROFILE_ENDPOINT = f"{BACKEND_URL}/users/me/"
 GAME_ENDPOINT = f"{BACKEND_URL}/game/"
-FAVOURITES_ENDPOINT = f"{BACKEND_URL}/Favourite/"
+FAVOURITES_ENDPOINT = f"{BACKEND_URL}/favourite/"
 
 
 
@@ -80,23 +80,23 @@ def get_games() -> requests.Response:
 
 
 def get_game(game_id: int) -> requests.Response:
-    endpoint = f"{GAME_ENDPOINT}{game_id}/"
+    endpoint = f"{GAME_ENDPOINT}/{game_id}/"
 
     if session_state.get("access_token"):
         return request_with_authorization_header("GET", endpoint)
     return requests.get(endpoint)
 
 
-def get_favorites() -> requests.Response:
+def get_favourites() -> requests.Response:
     return request_with_authorization_header("GET", FAVOURITES_ENDPOINT)
 
 
-def add_favorite(game_id: int) -> requests.Response:
+def add_favourite(game_id: int) -> requests.Response:
     endpoint = f"{FAVOURITES_ENDPOINT}{game_id}/"
     return request_with_authorization_header("POST", endpoint)
 
 
-def remove_favorite(game_id: int) -> requests.Response:
+def remove_favourite(game_id: int) -> requests.Response:
     endpoint = f"{FAVOURITES_ENDPOINT}{game_id}/"
     return request_with_authorization_header("DELETE", endpoint)
 

@@ -1,30 +1,31 @@
 import requests
 import streamlit as st
 
+# ИСПРАВЛЕННЫЙ БЛОК ИМПОРТА:
 from api.client import (
-    add_favorite,
+    add_favourite,       # Исправлено имя (было add_favourite)
+    remove_favourite,    # Исправлено имя (было remove_favourite)
     delete_game,
     get_error_message,
-    remove_favorite,
+
 )
 from auth.state import is_admin, is_authenticated
 
-
-def render_favorite_button(game: dict, key_prefix: str) -> None:
+def render_favourite_button(games: dict, key_prefix: str) -> None:
     if not is_authenticated():
         st.caption("Войдите, чтобы добавить запись в избранное.")
         return
 
-    game_id = game["id"]
-    is_favorite = game.get("is_favorite", False)
-    button_text = "Убрать из избранного" if is_favorite else "В избранное"
+    game_id = games["id"]
+    is_favourite = games.get("is_favorite", False)
+    button_text = "Убрать из избранного" if is_favourite else "В избранное"
 
     if st.button(button_text, key=f"{key_prefix}_favorite_{game_id}"):
         try:
-            if is_favorite:
-                response = remove_favorite(game_id)
+            if is_favourite:
+                response = remove_favourite(game_id)
             else:
-                response = add_favorite(game_id)
+                response = add_favourite(game_id)
         except requests.RequestException:
             st.error("Не удалось выполнить запрос к backend.")
             return
@@ -75,13 +76,15 @@ def render_game_card(game: dict) -> None:
         else:
             st.info("Изображение не добавлено")
 
-        st.subheader(game["title"])
+        st.subheader(game["Name"])
         st.write(game.get("short_description", ""))
 
-        render_favorite_button(game, key_prefix="card")
+        render_favourite_button(game, key_prefix="card")
 
         if st.button("Подробнее", key=f"card_details_{game_id}"):
             st.session_state["selected_game_id"] = game_id
             st.switch_page("pages/details.py")
 
         render_admin_actions(game_id, key_prefix="card")
+
+
