@@ -14,7 +14,7 @@ class Game(Base):
     Name: Mapped[str] = mapped_column(String, nullable=False)
     Genre: Mapped[str] = mapped_column(String, nullable=False)
     Description: Mapped[str] = mapped_column(String, nullable=False)
-    Number_top: Mapped[int] = mapped_column(Integer, nullable=False)
+    Number_top: Mapped[float] = mapped_column(Integer, nullable=False)
     Count_likes: Mapped[int] = mapped_column(Integer, nullable=False)
 
     # Исправлена опечатка автора (был Outhour, стало author).

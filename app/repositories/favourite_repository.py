@@ -38,8 +38,8 @@ class FavoriteRepository:
             .first()
         )
 
-    def delete(self, favourites: Favourite ) -> None:
-        self.db.delete(favourites)
+    def delete(self, favourite: Favourite ) -> None:
+        self.db.delete(favourite)
         self.db.commit()
 
 

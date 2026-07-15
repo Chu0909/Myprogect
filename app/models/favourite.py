@@ -3,13 +3,13 @@ from app.database import Base
 
 
 class Favourite(Base):
-    __tablename__ = "favourites"
+    __tablename__ = "favourite"
     __table_args__ = (
-        UniqueConstraint("user_id", "games_id"),
+        UniqueConstraint("user_id", "game_id"),
     )
 
     id = Column(Integer, primary_key=True)
-    games_id = Column(Integer, ForeignKey("games.id"))
+    game_id = Column(Integer, ForeignKey("games.id"))
     user_id = Column(Integer, ForeignKey("users.id"))
 
 

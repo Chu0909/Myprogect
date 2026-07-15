@@ -12,6 +12,10 @@ with st.form("create_game_form"):
     Name = st.text_input("Название")
     Genre = st.text_input("Жанр")
     Description = st.text_area("Описание")
+    Number_top = st.slider("Оценка", 0.0, 5.0, 4.5, 0.1)
+    Count_likes: float = 0
+    Outhour = st.text_input("Создатель")
+
     submitted = st.form_submit_button("Создать")
 
 if submitted:
@@ -21,7 +25,12 @@ if submitted:
 
     payload = {
         "Name": Name.strip(),
+        "Genre": Genre.strip(),
         "Description": Description.strip(),
+        "Number_top": Number_top,
+        "Count_likes": Count_likes,
+        "Outhour": Outhour.strip(),
+
     }
 
     try:

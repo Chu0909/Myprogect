@@ -7,10 +7,8 @@ from app.schemas.game import GameUpdate, GameCreate
 from app.services.game_service import GameService
 from app.services.favourite_service import FavouriteService
 
-router = APIRouter(
-    prefix="/favourite",
-    tags=["favourite"],
-)
+router = APIRouter(prefix="/favourites", tags=["favourites"])
+
 
 
 def favourite_service(
@@ -28,5 +26,14 @@ def add_favourite(
         service: FavouriteService = Depends(favourite_service),
 ):
     return service.add_favourite(schema)
+
+@router.get("/")
+def get_favourites(
+        user_id: int,
+        service: FavouriteService = Depends(favourite_service),
+):
+    return service.get_favourites(user_id=user_id)
+
+
 
 

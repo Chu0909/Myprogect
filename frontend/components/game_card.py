@@ -25,7 +25,8 @@ def render_favourite_button(games: dict, key_prefix: str) -> None:
             if is_favourite:
                 response = remove_favourite(game_id)
             else:
-                response = add_favourite(game_id)
+                user_id = st.session_state["profile"]["id"]
+                response = add_favourite(game_id, user_id)
         except requests.RequestException:
             st.error("Не удалось выполнить запрос к backend.")
             return

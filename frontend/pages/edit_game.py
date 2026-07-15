@@ -47,6 +47,7 @@ if submitted:
     payload = {
         "Name": Name.strip(),
         "Description": Description.strip(),
+
         "image_url": image_url.strip() or None,
     }
 

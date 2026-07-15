@@ -19,7 +19,6 @@ class GameService:
             Number_top=schema.Number_top,
             Count_likes=schema.Count_likes,
             Outhour=schema.Outhour,
-
         )
 
         return self.repository.create(game)
@@ -55,9 +54,6 @@ class GameService:
         if schema.Name is not None:
             game.Name = schema.Name
 
-        if schema.Outhour is not None:
-            game.Outhour = schema.Outhour
-
         return self.repository.update(game)
 
     def delete_game(self, game_id: int) -> None:
@@ -65,5 +61,3 @@ class GameService:
 
         self.repository.delete(game)
 
-    def get_game(self):
-        pass

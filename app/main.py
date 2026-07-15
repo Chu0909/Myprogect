@@ -33,36 +33,3 @@ app.include_router(favourite_router)
 
 if __name__ == '__main__':
     uvicorn.run("main:app", host=settings.host, port=8000, reload=True)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
