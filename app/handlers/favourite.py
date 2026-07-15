@@ -18,7 +18,7 @@ def favourite_service(
 
 
 @router.post(
-    "/",
+    "",
     status_code=status.HTTP_201_CREATED,
 )
 def add_favourite(
@@ -27,7 +27,7 @@ def add_favourite(
 ):
     return service.add_favourite(schema)
 
-@router.get("/")
+@router.get("/{user_id}")
 def get_favourites(
         user_id: int,
         service: FavouriteService = Depends(favourite_service),

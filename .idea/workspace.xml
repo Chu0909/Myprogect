@@ -2,23 +2,15 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvyrgerg">
+      <change afterPath="$PROJECT_DIR$/app/handlers/images.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/image.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/handlers/favourite.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/favourite.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/favourite.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/favourite.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/models/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/repositories/favourite_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/repositories/favourite_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/favourite.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/favourite.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/services/favourite_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/favourite_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/services/game_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/services/game_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/api/client.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/api/client.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/components/game_card.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/components/game_card.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/pages/create_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/create_game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/details.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/details.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/edit_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/edit_game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/favourite.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/favourite.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

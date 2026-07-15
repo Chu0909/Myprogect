@@ -3,6 +3,10 @@ import streamlit as st
 
 from api.client import create_game, get_error_message
 from auth.state import require_admin
+import streamlit as st
+import requests
+
+from frontend.api.client import BACKEND_URL, upload_image
 
 
 require_admin()
@@ -15,6 +19,11 @@ with st.form("create_game_form"):
     Number_top = st.slider("Оценка", 0.0, 5.0, 4.5, 0.1)
     Count_likes: float = 0
     Outhour = st.text_input("Создатель")
+
+    uploaded_file = st.file_uploader("Изображение")
+
+    if uploaded_file is not None:
+        st.image(uploaded_file)
 
     submitted = st.form_submit_button("Создать")
 
@@ -33,6 +42,23 @@ if submitted:
 
     }
 
+    game = create_response.json()
+    game_id = game["id"]
+
+    game_data = upload_image(uploaded_file)
+
+    requests.patch(
+        f"{BACKEND_URL}/games/{game_id}",
+        json={
+            "photo_path": game_data["photo_path"],
+
+    },
+)
+    st.image(image_data["image_url"])
+
+    image_url = f"{BACKEND_URL}{game['photo_path']}"
+
+
     try:
         response = create_game(payload)
     except requests.RequestException:
@@ -45,3 +71,5 @@ if submitted:
         st.switch_page("pages/details.py")
     else:
         st.error(get_error_message(response))
+
+image_url = f"{BACKEND_URL}{game['photo_path']}"
