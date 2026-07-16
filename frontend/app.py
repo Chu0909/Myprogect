@@ -28,6 +28,7 @@ pages = {
             url_path="Детали",
         ),
     ],
+
     "Пользователь": [
         st.Page(
             "pages/favourite.py",  # Проверьте, верна ли папка frontend/
@@ -56,6 +57,16 @@ pages = {
             url_path="Регистрация",
         ),
     ],
+
+
+    "Квиз": [
+        st.Page(
+        "pages/quiz.py",
+            title="Квиз",
+            icon=":material/sports_esports:",
+            url_path="quiz",
+        ),
+    ],
 }
 
 # 4. Динамическое добавление админ-панели
@@ -75,6 +86,5 @@ if is_admin():
         ),
     ]
 
-# 5. КРИТИЧЕСКИ ВАЖНО: Инициализация и запуск навигации
 pg = st.navigation(pages)
 pg.run()

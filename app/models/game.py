@@ -25,6 +25,9 @@ class Game(Base):
     # ИСПРАВЛЕНО: Сделано nullable=True (могут быть пустыми при создании игры)
     photo_path: Mapped[str] = mapped_column(String, nullable=True)
 
+    
+
+
 
 
 

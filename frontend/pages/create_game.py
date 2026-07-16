@@ -38,6 +38,12 @@ if submitted:
         "Outhour": Outhour.strip()
     }
 
+    if uploaded_file is not None:
+        # Превращаем байты Streamlit в формат для requests
+        files = {"photo": (uploaded_file.name, uploaded_file.getvalue(), uploaded_file.type)}
+
+        response = requests.post(f"{BACKEND_URL}/api/games/", files=files)
+
     # 1. Создаем запись игры в БД
     try:
         response = create_game(payload)

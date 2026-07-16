@@ -1,16 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="feat: Day666677774564636362457473533gsrhjxfdjcfgjcgjcghkcghkcgh45346sdvzsbzsbsdthftymftgugvyrgerg">
+    <list default="true" id="e9158bbe-0f3b-4fda-889f-0ca6ac07de34" name="Changes" comment="fff">
+      <change afterPath="$PROJECT_DIR$/frontend/pages/quiz.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/handlers/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/handlers/images.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/handlers/images.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/models/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/models/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/schemas/image.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/schemas/image.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/components/game_card.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/components/game_card.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/pages/catalog.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/catalog.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/pages/create_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/pages/create_game.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -245,7 +241,15 @@
       <option name="project" value="LOCAL" />
       <updated>1784033140488</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="fff">
+      <option name="closed" value="true" />
+      <created>1784192315938</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1784192315938</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -275,7 +279,8 @@
     <MESSAGE value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy,uguyuhkft7dfhdzhxzdfhzdrh" />
     <MESSAGE value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvy" />
     <MESSAGE value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvyrgerg" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Day66667777456463636245747353345346sdvzsbzsbsdthftymftgugvyrgerg" />
+    <MESSAGE value="fff" />
+    <option name="LAST_COMMIT_MESSAGE" value="fff" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
