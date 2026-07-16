@@ -11,12 +11,12 @@ from app.handlers.favourite import router as favourite_router
 from app.models.game import Game
 from app.models.user import User
 from app.schemas.game import GameCreate, GameResponse
-from pathlib import Path
 
 from fastapi import FastAPI
-from fastapi.staticfiles import StaticFiles
 
 from app.handlers import images
+from fastapi.staticfiles import StaticFiles
+from pathlib import Path
 
 settings = get_settings()
 app = FastAPI(
@@ -45,10 +45,6 @@ if __name__ == '__main__':
     MEDIA_DIR = Path(__file__).resolve().parent / "media"
     MEDIA_DIR.mkdir(parents=True, exist_ok=True)
 
-    app.mount(
-        "/media",
-        StaticFiles(directory=MEDIA_DIR),
-        name="media",
-    )
+    app.mount("/media", StaticFiles(directory=MEDIA_DIR), name="media")
 
     app.include_router(images.router)

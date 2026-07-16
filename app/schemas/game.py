@@ -25,6 +25,7 @@ class GameResponse(BaseModel):
     id: int
     Name: str
     Description: str
+    photo_path: str | None
 
 
 

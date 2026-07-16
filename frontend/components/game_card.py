@@ -1,15 +1,18 @@
 import requests
 import streamlit as st
 
+
 # ИСПРАВЛЕННЫЙ БЛОК ИМПОРТА:
 from api.client import (
-    add_favourite,       # Исправлено имя (было add_favourite)
-    remove_favourite,    # Исправлено имя (было remove_favourite)
+    add_favourite,
+    remove_favourite,
     delete_game,
     get_error_message,
-
 )
+# Добавлен импорт BACKEND_URL для правильного отображения картинок
+from api.client import BACKEND_URL
 from auth.state import is_admin, is_authenticated
+
 
 def render_favourite_button(games: dict, key_prefix: str) -> None:
     if not is_authenticated():
@@ -44,16 +47,16 @@ def render_admin_actions(game_id: int, key_prefix: str) -> None:
     edit_column, delete_column = st.columns(2)
 
     if edit_column.button(
-        "Редактировать",
-        key=f"{key_prefix}_edit_{game_id}",
+            "Редактировать",
+            key=f"{key_prefix}_edit_{game_id}",
     ):
         st.session_state["edit_game_id"] = game_id
         st.switch_page("pages/edit_game.py")
 
     if delete_column.button(
-        "Удалить",
-        key=f"{key_prefix}_delete_{game_id}",
-        type="primary",
+            "Удалить",
+            key=f"{key_prefix}_delete_{game_id}",
+            type="primary",
     ):
         try:
             response = delete_game(game_id)
@@ -67,25 +70,35 @@ def render_admin_actions(game_id: int, key_prefix: str) -> None:
         else:
             st.error(get_error_message(response))
 
-
 def render_game_card(game: dict) -> None:
-    game_id = game["id"]
+    game_id = game.get("id")
 
     with st.container(border=True):
-        if game.get("image_url"):
-            st.image(game["image_url"], use_container_width=True)
+        # 1. Проверяем все возможные ключи, которые может вернуть бэкенд
+        photo_path = game.get("photo_path") or game.get("image_url")
+
+        if photo_path:
+            # 2. Если бэкенд вернул полный URL (начинается с http), берем его
+            if photo_path.startswith("http://") or photo_path.startswith("https://"):
+                full_image_url = photo_path
+            else:
+                # 3. Если путь относительный (например, /media/games/file.jpg)
+                # Убираем лишние слэши при склеивании базового URL и пути
+                base_url = BACKEND_URL.rstrip("/")
+                clean_path = photo_path.lstrip("/")
+                full_image_url = f"{base_url}/{clean_path}"
+
+            st.image(full_image_url, use_container_width=True)
         else:
             st.info("Изображение не добавлено")
 
-        st.subheader(game["Name"])
-        st.write(game.get("short_description", ""))
+            st.subheader(game["Name"])
+            st.write(game.get("short_description", ""))
 
-        render_favourite_button(game, key_prefix="card")
+            render_favourite_button(game, key_prefix="card")
 
-        if st.button("Подробнее", key=f"card_details_{game_id}"):
-            st.session_state["selected_game_id"] = game_id
-            st.switch_page("pages/details.py")
+    if st.button("Подробнее", key=f"card_details_{game_id}"):
+        st.session_state["selected_game_id"] = game_id
+        st.switch_page("pages/details.py")
 
-        render_admin_actions(game_id, key_prefix="card")
-
-
+    render_admin_actions(game_id, key_prefix="card")

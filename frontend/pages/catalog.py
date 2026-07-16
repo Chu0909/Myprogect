@@ -21,14 +21,16 @@ if not response.ok:
     st.error(get_error_message(response))
     st.stop()
 
-game = response.json()
+# ИСПРАВЛЕНО: Называем переменную во множественном числе (games), так как это список
+games_list = response.json()
 
-if not game:
+if not games_list:
     st.info("В каталоге пока нет записей.")
     st.stop()
 
 columns = st.columns(3)
 
-for index, game in enumerate(game):
+# ИСПРАВЛЕНО: Перебираем games_list, а каждую отдельную игру называем single_game
+for index, single_game in enumerate(games_list):
     with columns[index % 3]:
-        render_game_card(game)
+        render_game_card(single_game)

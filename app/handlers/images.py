@@ -44,7 +44,6 @@ async def upload_image(
     )
 
     return ImageUploadResponse(
-        filename=filename,
         photo_path=photo_path,
-        image_url=str(image_url),
+
     )

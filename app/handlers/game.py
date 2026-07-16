@@ -1,3 +1,4 @@
+from typing import List  # Добавлен импорт для поддержки списка в response_model
 from fastapi import APIRouter, Depends, status
 from sqlalchemy.orm import Session
 
@@ -9,7 +10,6 @@ router = APIRouter(
     prefix="/game",
     tags=["game"],
 )
-
 
 
 def get_game_service(
@@ -30,9 +30,11 @@ def create_game(
     return service.create_game(schema)
 
 
+# ИСПРАВЛЕНО: Добавлен декоратор роутера для GET-запроса списка игр
 @router.get(
     "/",
-    response_model=list[GameResponse],
+    response_model=List[GameResponse],  # Возвращает список игр
+    status_code=status.HTTP_200_OK,
 )
 def get_games(
     service: GameService = Depends(get_game_service),
